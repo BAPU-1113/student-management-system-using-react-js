@@ -1,0 +1,20 @@
+{
+  "students": [
+    {
+      "id": "4",
+      "name": "Sneh Gupta",
+      "rollNumber": "301",
+      "class": "11th",
+      "email": "sneh@example.com",
+      "phone": "9876543213"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "name": "Admin User"
+    }
+  ]
+}
